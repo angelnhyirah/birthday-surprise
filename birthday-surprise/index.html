@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Kalam:wght@400&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="slide1" class="slide active">
+        <h1>HELLO MY LOVE</h1>
+        <p>I have a surprise for you. Do you want to see.</p>
+        <button onclick="showSlide(2)">Yes please</button>
+        <button onclick="showSlide(3)">No thanks</button>
+    </div>
+
+    <div id="slide2" class="slide">
+        <h1>THESE ARE FOR YOU</h1>
+        <p>i hope you like it</p>
+        <div class="options">
+            <div class="box" onclick="showSlide(7)"><img src="balloon.png" alt="Surprise" class="option-image"></div>
+            <div class="box" onclick="showSlide(4)"><img src="song.png" alt="Song" class="option-image"></div>
+            <div class="box" onclick="showSlide(5)"><img src="letter.png" alt="Letter" class="option-image"></div>
+        </div>
+    </div>
+
+    <div id="slide7" class="slide">
+        <h1>Close your eyes and make a wish</h1>
+        <div class="celebration">
+            <img src="cake.png" alt="Birthday Cake" class="cake">
+            <div class="message">HAPPY BIRTHDAY!</div>
+            <div class="balloons">🎈🎈🎈</div>
+        </div>
+        <button onclick="showSlide(2)">← Back</button>
+    </div>
+
+    <div id="slide3" class="slide">
+        <div class="crying"><img src="crying.gif" alt="Crying" class="crying-gif"></div>
+        <p>I promise you'll like it</p>
+        <button onclick="showSlide(1)">try again</button>
+    </div>
+
+    <div id="slide4" class="slide">
+        <h1>This song is for you</h1>
+        <p class="dance-note">Use it to dance!</p>
+        <iframe width="560" height="315" src="https://youtu.be/SOJpE1KMUbo?si=S0KxIM1qk0qnze0i"
+         frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <button onclick="showSlide(2)">← Back</button>
+    </div>
+
+    <div id="slide5" class="slide">
+        <div class="paper">
+            <p>My dearest sister,</p>
+            <p>Today is not just your birthday it's a celebration of the incredible person you are and the beautiful role you play in my life. From the very beginning, you've been my protector, my guide, and my biggest blessing, even when I don't say it enough.</p>
+            <p>I know I haven't always been the best sister, but please believe me when I say my love for you has always been deep, real, and unshaken. You've done so much for me more than I could ever fully put into words. From the things you buy me, to the way you always make sure I'm okay, to the little moments where you just show up for me you make me feel loved in ways that truly matter.</p>
+            <p>And yes, even your "insults" are something I've come to understand as your own special love language. Because I know behind every teasing word is a heart that loves me so much. That's just who you are strong, real, caring, and full of love in your own unique way. And I love you right back, just as deeply.</p>
+            <p>I admire you more than you know. I want to see you grow into the happiest, strongest, most successful version of yourself. I want all your dreams to come true, and I pray that life gives you back all the joy, kindness, and love you've poured into others especially me.</p>
+            <p>On your birthday, I wish you a life filled with peace, laughter, success, and endless love. I will always be here for you, just like you've always been there for me.</p>
+            <p>I love you more than words can ever fully explain. Always and forever</p>
+        </div>
+        <button onclick="showSlide(6)">→ Next</button>
+    </div>
+
+    <div id="slide6" class="slide">
+        <h1>HAPPY 23rd BIRTHDAY VANESSA. with all my love</h1>
+        <p class="signature">by your amazing sister, NHYIRAH.</p>
+        <div class="stickers">🎀 ❤️ 🎈</div>
+        <button onclick="showSlide(1)">Start Again</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
